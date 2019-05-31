@@ -4,7 +4,7 @@
  
 **Week of Internship**: 1
 
-**Mentor Name :** Sravanthi
+**Mentor Name :**Ravsimar Singh````````
 
 **Activities:** Learnt JavaScript ,HTML and Css from the given documentation.Then I learnt about the physics behind the experiment and actually calculated the steps before performing into the program to get a crisp idea about the flow of  program. After which I implemented using javascript and bootstrap mainly.
  
